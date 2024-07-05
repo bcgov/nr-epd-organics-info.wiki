@@ -11,27 +11,19 @@
 ## Review sprint format and terms
 
 Our plan:
-- 1 week sprints
-- XX (Wednesday) - XX (Tuesday) 
-- 3 meeting formats: Planning (45mins), Review (30mins), Retrospective (15mins)
+- 1 week sprints (Thursday to Thursday) 
+- 2 meeting formats: Review (30mins), Planning (45mins)
 
 Agile approaches:
-- **Sprint backlog** a prioritized subset of tasks to work on during the sprint from the full project backlog
-- **User Stories** as short, simple description of features from perspective of person wanting system capabilities
-- Estimating using **Planning poker** (secret betting on task time) to estimate effort 
-  - We'll use Fibonacci #s (0, 1, 1, 2, 3, 5, 8...) 
+- **Sprint backlog** a prioritized subset of tasks to work on during the sprint from the full project backlog  
+~~- **User Stories** as short, simple description of features from perspective of person wanting system capabilities~~
+- Identifying a **definition of ready** for evaluating ability to begin work
 - Having a **Definition of done** for features, typically a checklist covering all work to mark feature as complete
-- Identifying a **definition of ready** for evaluating ability to begin work on user stories
-
-Confirm project tools:
-- Communication channels:
-- Task tracking and Project management:
-- Backlog list: 
-- Code development/review:
 
 ## Set sprint goal
 - 1-2 sentences, so at future meetings can review to answer "Was this last sprint successful?"
 	
+
 ## Build sprint backlog
 - Work from project backlog and user stories to develop sprint backlog, estimate each item using planning poker
 
@@ -47,11 +39,10 @@ Confirm project tools:
 
 ### PM Sprint Checklist
 Review sprint format and terms
-- [ ] Introductions
-- [ ] Introduce format and agile concepts
-Confirm project tools
-- [ ] Project tools
-- [ ] Discuss: who is responsible?
+- [ ] (If needed) Introductions
+- [ ] (If needed) Introduce format and agile concepts
+- [ ] (If needed) Project tools
+- [ ] (If needed) Discuss: who is responsible?
 Set sprint goal
 - [ ] Define the sprint goal (e.g., Build feature X to coincide with holiday launch (signaling that a feature delivery by a certain milestone is the main sprint goal).
 - [ ] Discuss new info
@@ -87,11 +78,13 @@ Consense and Process Check-out
 
 
 
-# Sprint Review and Retro
+# Sprint Review 
 
 ## Sprint Review
 
-### Discussion of Backlog, work done/not done, and hour breakdown
+### Discussion of Backlog, work done/not done, and time spent
+
+Sneaking in some Retro: Brainstorm of 2 key questions: what went well in sprint, what could be improved
 
 ### Demonstrations of sprint work  
 
@@ -100,23 +93,17 @@ Consense and Process Check-out
 - Review Bugs raised   
 - Identify known and/or descoped issues (if any)
 
-## Sprint Retrospective
-
-Roundtable discussion: 
-- What went well in the Sprint?
-- What could be improved?
-- What will we commit to improve in the next Sprint (actionable)?
-
 ### PM Review and Retrospective Checklist
 Review
 - [ ] (if needed) Introductions
 - [ ] Product backlog discussion  
 - [ ] Demonstrations of sprint work  
 - [ ] Outline of work completed/not completed "key events or problems that occurred during the Sprint"
+- [ ] Brainstorm of 2 key questions: what went well in sprint, what could be improved
 - [ ] Review Bugs raised   
 - [ ] Identify known and/or descoped issues (if any)
 Retrospective
-- [ ] Brainstorm of 2 key questions: what went well in sprint, what could be improved
+
 - [ ] Team discussion of all key questions
 - [ ] Refinement of commit to improve answers into actionable items (and who can do them)
 - [ ] Agree/signoff on actionable items
