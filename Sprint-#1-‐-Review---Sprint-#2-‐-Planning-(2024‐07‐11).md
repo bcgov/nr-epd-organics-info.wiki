@@ -38,8 +38,6 @@ Some remaining bits to fix:
   - search
   - data layers 
 
-Flow: these small fixes will be made in the PR, some async review and Konane will approve on the PR.
-
 ### Outline of key events and/or problems
 - Work completed/not completed
 - Review Bugs raised   
@@ -47,3 +45,50 @@ Flow: these small fixes will be made in the PR, some async review and Konane wil
 
 - Just that search component piece in review
 
+### Discussion of PR review flow: 
+
+- Will continue promoting directly to TEST then PROD once PR is approved
+- Flow: Chris will batch some things, some minor technical/backend PRs.  Will add Konane to review for larger and feature PRS.
+- After Demo/Sprint Review small fixes will be made in the same PR, Chris to ping when ready for re-review, some async review and Om/Konane will approve on the PR.
+
+
+## Sprint Planning # 2
+
+| Item                           | Time (min) |
+| ------------------------------ | ------- |
+| Introductions (if needed)      |         |
+| Review sprint format and project tools | 5   |
+| Set sprint goal                | 5       |
+| Build sprint backlog	         | 30      |
+| Consense and Process Check-out | 5       |
+
+## Review sprint format and terms
+
+Our plan:
+- 1 week sprints (Thursday to Thursday) 
+- 2 meeting formats: Review (30mins), Planning (45mins)
+
+## Set sprint goal
+
+- 1-2 sentences, so at future meetings can review to answer "Was this last sprint successful?"
+
+This sprint:
+
+_Previous sprint: Get a basic map view up that displays markers for facilities (markers, zoom in/out, headers from auth page). Complete onboarding to materials: review figma, get answers to any questions._
+
+
+## Build sprint backlog
+
+- Work from project backlog to develop sprint backlog
+
+
+
+
+## Consense and Process Check-out
+
+- Check in -- this looks okay for now?
+  - 
+- Everyone knows what to do?
+  -  	
+
+## Post-meeting
