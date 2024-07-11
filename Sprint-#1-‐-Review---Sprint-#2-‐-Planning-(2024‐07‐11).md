@@ -74,15 +74,17 @@ Our plan:
 
 This sprint:
 
+Work on showing the list of search results on the map.  Incorporate text changes to authorization list page.
+
 _Previous sprint: Get a basic map view up that displays markers for facilities (markers, zoom in/out, headers from auth page). Complete onboarding to materials: review figma, get answers to any questions._
 
+- Search results will be a bit complicated based on the screen sizes. 
+- Application status and documentation might be for a future sprint.
+- Will break out the #106 issue advanced search into two tickets.
 
 ## Build sprint backlog
 
-- Work from project backlog to develop sprint backlog
-
-
-
+- Revised backlog
 
 ## Consense and Process Check-out
 
