@@ -29,10 +29,10 @@ There are 3 kinds of results that are displayed in the autocomplete dropdown or 
 ## Places
 
 There is a file that we generated that contains a list of ~1700 place names and locations (latitude/longitude) found in BC.
-This list was extracted from the BC Gazetteer, which can be downloaded in CSV (and XLSX) format from here:
+This list was extracted from the BC Gazetteer, which can be downloaded in CSV and XLSX format from here:
 [BC Gazetteer - Open Government](https://open.canada.ca/data/dataset/d92224ee-03ef-4904-be53-b677d8e01ac4)
 
-The CSV file contains about 41,000 places! Of these, a subset of places were extracted based on the **feature type**. 
+The file contains about 41,000 places! Of these, a subset of places were extracted based on the **feature type**. 
 It was decided to include the following feature types:
 - City
 - Community, Recreational Community, and Urban Community
@@ -46,5 +46,7 @@ All places that have the above feature type were extracted and put in a `places.
 
 The input `places.csv` file and the JavaScript code (`places.js`) to do the extraction are included in the repo in the `frontend/scripts` folder.
 If you need to re-generate the list (or add or remove feature types), then simply run `node places.js` from the scripts folder to generate a new JSON file. Then copy the output `frontend/scripts/places.json` file from the scripts folder into the `frontend/public` folder, replacing the existing file.
+
+The `places.csv` file was manually created by downloading the XLSX file from above, and removing all the columns that aren't needed, only keeping (and renaming) these 5 columns: `name,featureType,code,lat,lng`. Then it was exported as a CSV file to keep the file size as small as possible.
 
 There is also this reference for BC place names which uses the same data source - [BC Geographical Names](https://www2.gov.bc.ca/gov/content/governments/celebrating-british-columbia/historic-places/geographical-names)
