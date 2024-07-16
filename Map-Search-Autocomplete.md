@@ -10,7 +10,7 @@ Both of these autocomplete components will work in the same way.
 There are 3 kinds of results that are displayed in the autocomplete dropdown or list:
 1. Authorizations/facilities that match by `Regulated Party`, `Facility Location`, or `Authorization Number`
 2. Authorizations/facilities that match by `Postal Code` (which is extracted from the `Facility Location`)
-3. Places that match a list of ~1,700 places in BC
+3. Places that match a list of cities/towns/etc in BC (see the Places section below for more details)
 
 ### Rules
 1. The user must type in at least **3 characters** for the autocompletion dropdown or list to appear.
@@ -28,7 +28,7 @@ There are 3 kinds of results that are displayed in the autocomplete dropdown or 
 
 ## Places
 
-There is a file that we generated that contains a list of ~1700 place names and locations (latitude/longitude) found in BC.
+There is a file that we generated that contains a list of 3266 place names and locations (latitude/longitude) found in BC.
 This list was extracted from the BC Gazetteer, which can be downloaded in CSV and XLSX format from here:
 [BC Gazetteer - Open Government](https://open.canada.ca/data/dataset/d92224ee-03ef-4904-be53-b677d8e01ac4)
 
@@ -39,6 +39,7 @@ It was decided to include the following feature types:
 - District Municipality, Mountain Resort Municipality, and Resort Municipality
 - Landing
 - Locality
+- Indian Reserve-Réserve indienne
 - Town
 - Village, First Nation Village
 
