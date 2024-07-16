@@ -2,6 +2,7 @@
 
 #### Screen sizes
 On larger screens there is a search input in the top left corner that has an autocomplete dropdown for the authorization data (as shown above). 
+
 On smaller screens there is a search button in the same top left corner that when clicked will display a popup with an autocomplete list.
 Both of these autocomplete components will work in the same way.
 
