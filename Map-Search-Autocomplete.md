@@ -1,18 +1,18 @@
 ![image](https://github.com/user-attachments/assets/4aecd7df-9afc-44ec-b06b-32e0c2eba3d3)
 
-#### Screen sizes
+### Screen sizes
 On larger screens there is a search input in the top left corner that has an autocomplete dropdown for the authorization data (as shown above). 
 
 On smaller screens there is a search button in the same top left corner that when clicked will display a popup with an autocomplete list.
 Both of these autocomplete components will work in the same way.
 
-#### Kinds of results
+### Kinds of results
 There are 3 kinds of results that are displayed in the autocomplete dropdown or list:
 1. Authorizations/facilities that match by `Regulated Party`, `Facility Location`, or `Authorization Number`
 2. Authorizations/facilities that match by `Postal Code` (which is extracted from the `Facility Location`)
 3. Places that match a list of ~1,700 places in BC
 
-#### Rules
+### Rules
 1. The user must type in at least **3 characters** for the autocompletion dropdown or list to appear.
 
 2. If the search text looks like a postal code (starting with a 'V' and following the postal code format of V#V #V#), then the **top 3** matching postal codes (found from facility addresses) that *start with* the search text will be shown.
