@@ -1,4 +1,3 @@
-## Map Search Autocomplete
 ![image](https://github.com/user-attachments/assets/4aecd7df-9afc-44ec-b06b-32e0c2eba3d3)
 
 #### Screen sizes
