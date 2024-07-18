@@ -1,16 +1,22 @@
-# Sprint 2 Review 
+# Sprint #2 Review 
 
 ## Revisit Goal of Sprint #1
 
-Work on showing the list of search results on the map. Incorporate text changes to authorization list page.
+Work on showing the list of search results on the map. Incorporate text changes to authorization list page and getting the autocomplete on the search results.
 
 ### Demonstrations of sprint work  
 
 ### Outline of key events and/or problems
-- Work completed/not completed
-- Review Bugs raised   
-- Identify known and/or descoped issues (if any)
-
+- Overall on track with the goals we put forward last week
+- Auto-complete is now functional, it matches facilities by regulated party name, city, postal code and authorization number
+- Six results show up with the auto-complete
+- Three characters have to be written for auto-complete to trigger
+- If you click on an auto-complete result it will zoom to the location
+- Chris will implement a reset button in the search results pane
+- Auto-complete for large screens has been implemented, but not yet on small screens
+- Page buttons has been added to the search results pane
+- Currently swipe for search results on mobile is not functional but Chris intends to implement it. We will not implement arbitrary heights.
+- The pagination for the search results pane will be moved to the top.
 ---
 
 
@@ -31,7 +37,10 @@ Our plan:
 - 2 meeting formats: Review (30mins), Planning (45mins)
 
 ## Set sprint goal
-- 1-2 sentences, so at future meetings can review to answer "Was this last sprint successful?"
+- Work will start on authorization details and download
+- Data layers
+- Point search and polygon search
+- Mobile search dialog
 	
 
 ## Build sprint backlog
