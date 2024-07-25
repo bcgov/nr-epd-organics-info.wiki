@@ -79,13 +79,14 @@ Agile approaches:
     - ... anything else?
   - focus on making the code readable first  
 
-
 ## Consense and Process Check-out
 
 - Check in -- this looks okay for now?
 - Everyone knows what to do?
-	
+
+Yes	
 
 ## Post-meeting
 
+- #todo: Kunle needs a version of the backlog showing what happened during this code with us, dawn will send a link
 
