@@ -1,6 +1,6 @@
 # Welcome to the Organics Info (ORI) wiki!
 
-We are using this wiki to store note and details on how we work.
+We are using this wiki to store documentation and details on how we work.
 
 ## Documentation
  
