@@ -33,7 +33,7 @@ Capturing our agreements for how we will run Sprints and work together in Jan 20
 ## Review sprint format and terms
 
 Our plan:
-- 1 week sprints (Thursday to Thursday) 
+- 1 week sprints (Tuesday to Tuesday) 
 - 2 meeting formats: Review (30mins), Planning (30mins)
 
 Agile approaches:
