@@ -33,9 +33,9 @@ Our plan:
 
 Agile approaches:
 - **Sprint backlog** a prioritized subset of tasks to work on during the sprint from the full project backlog  
-~~- **User Stories** as short, simple description of features from perspective of person wanting system capabilities~~
-- Identifying a **definition of ready** for evaluating ability to begin work (mockups, PO agreement, service design or solution architecting to ensure dependencies have been identified)
-~~- Having a **Definition of done** for features, typically a checklist covering all work to mark feature as complete~~
+- ~~**User Stories** as short, simple description of features from perspective of person wanting system capabilities~~
+- Identifying a **definition of ready** for evaluating ability to begin work (mockups, PO agreement, service design or solution architecting to ensure dependencies have been identified)  
+- ~~Having a **Definition of done** for features, typically a checklist covering all work to mark feature as complete~~
 
 ## Set sprint goal
 - 1-2 sentences, so at future meetings can review to answer "Was this last sprint successful?"
