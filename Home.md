@@ -18,3 +18,5 @@ We are using this wiki to store documentation and details on how we work.
 - [Sprint 4 Review and Wrap Up](https://github.com/bcgov/nr-epd-organics-info/wiki/v1-Sprint-4-Review-and-Wrap-Up-(2024%E2%80%9008%E2%80%9001))
 
 ## v2 Sprint
+
+- [Sprint Plan and Work Notes](https://github.com/bcgov/nr-epd-organics-info/wiki/v2-Plan-and-Sprint-Notes)
