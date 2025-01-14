@@ -44,14 +44,16 @@ Agile approaches:
 
 # Sprint Review
 
-Discussion of Backlog, work done/not done, and time spent
+### Discussion of Backlog, work done/not done, and time spent
+
 Sneaking in some Retro: Brainstorm of 2 key questions: what went well in sprint, what could be improved
 
-Demonstrations of sprint work
-Outline of key events and/or problems
-Work completed/not completed
-Review Bugs raised
-Identify known and/or descoped issues (if any)
+### Demonstrations of sprint work  
+
+### Outline of key events and/or problems
+- Work completed/not completed
+- Review Bugs raised   
+- Identify known and/or descoped issues (if any)
 
 ---
 
