@@ -42,6 +42,17 @@ Agile approaches:
 - Identifying a **definition of ready** for evaluating ability to begin work (mockups, PO agreement, service design or solution architecting to ensure dependencies have been identified)  
 - ~~Having a **Definition of done** for features, typically a checklist covering all work to mark feature as complete~~
 
+# Sprint Review
+
+Discussion of Backlog, work done/not done, and time spent
+Sneaking in some Retro: Brainstorm of 2 key questions: what went well in sprint, what could be improved
+
+Demonstrations of sprint work
+Outline of key events and/or problems
+Work completed/not completed
+Review Bugs raised
+Identify known and/or descoped issues (if any)
+
 ---
 
 # Sprint 1
