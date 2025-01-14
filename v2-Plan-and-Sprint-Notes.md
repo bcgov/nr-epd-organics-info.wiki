@@ -21,7 +21,7 @@ Capturing our agreements for how we will run Sprints and work together in Jan 20
 
 ---
 
-# Sprint 1 Planning
+# Sprint Planning
 
 | Item                           | Time (min) |
 | ------------------------------ | ------- |
@@ -41,6 +41,10 @@ Agile approaches:
 - ~~**User Stories** as short, simple description of features from perspective of person wanting system capabilities~~
 - Identifying a **definition of ready** for evaluating ability to begin work (mockups, PO agreement, service design or solution architecting to ensure dependencies have been identified)  
 - ~~Having a **Definition of done** for features, typically a checklist covering all work to mark feature as complete~~
+
+---
+
+# Sprint 1
 
 ## Set sprint goal
 - *1-2 sentences, so at future meetings can review to answer "Was this last sprint successful?"*
