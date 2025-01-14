@@ -78,3 +78,31 @@ Sneaking in some Retro: Brainstorm of 2 key questions: what went well in sprint,
 - *Everyone knows what to do?*
 
 - Yes
+
+---
+
+# Sprint 1 Review and Sprint 2 Planning
+
+PR: https://github.com/bcgov/nr-epd-organics-info/pull/343
+
+- Question: Should selecting the from the search lead to a "selected state"
+  - switch it to select state when a single authorizations was clicked on (not something like a city for example)
+- Question: Should we add a new state (selected, filtered, hover state)?
+  - let's park this to would be nice to have
+
+- Feedback on base layers:
+  - Should be the colour vs. greyscale as default
+  - Jamie demo'd hybrid vector / raster approach: https://3d.bcforestengineers.info/#loc=8.52/50.0244/-121.777
+    - feedback: this is another nice to have, not want to have right away
+  - What we know about users from usability testing: more expert users wanted imagery/additional base layers
+  - Replace Pale OSM with topo map
+  - staying to visual look in figma (there were updates to BC Design System)
+
+- Reflections:
+  - Roll our own plugin, need to change styles
+
+
+Remaining bugs/issues to resolve:
+- the base map picker
+
+
