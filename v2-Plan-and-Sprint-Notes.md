@@ -83,6 +83,9 @@ Sneaking in some Retro: Brainstorm of 2 key questions: what went well in sprint,
 
 # Sprint 1 Review and Sprint 2 Planning
 
+
+## Review 
+
 PR: https://github.com/bcgov/nr-epd-organics-info/pull/343
 
 - Question: Should selecting the from the search lead to a "selected state"
@@ -111,4 +114,10 @@ PR: https://github.com/bcgov/nr-epd-organics-info/pull/343
 Remaining bugs/issues to resolve from this sprint:
 - The base map picker
 
+## Planning
+
+Goal: Work on map, focus on high priority features and tasks, especially the radius search functionality
+- https://github.com/bcgov/nr-epd-organics-info/issues/234
+
+Backlog: https://github.com/orgs/bcgov/projects/171/views/2
 
