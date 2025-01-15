@@ -97,12 +97,18 @@ PR: https://github.com/bcgov/nr-epd-organics-info/pull/343
   - What we know about users from usability testing: more expert users wanted imagery/additional base layers
   - Replace Pale OSM with topo map
   - staying to visual look in figma (there were updates to BC Design System)
+  - Nice to have: the data layers move out from under the search results tray
 
 - Reflections:
+  - Haven't yet taken up the testing yet, not sure how to scope timing for that yet
+    - Your own sweet spot, maybe after initial PR review
   - Roll our own plugin, need to change styles
-
-
-Remaining bugs/issues to resolve:
-- the base map picker
+  - Used the first PR to get to know the project
+  - Secrets (.env file) is easy to be out of sync, no good solution
+    - Ideal workflow: catch .env syncing? (obviously not in git, but a .env gen in github for OpenShift token)
+    - Om might take on writing this as a script to write, depends on OS, some considerations
+ 
+Remaining bugs/issues to resolve from this sprint:
+- The base map picker
 
 
