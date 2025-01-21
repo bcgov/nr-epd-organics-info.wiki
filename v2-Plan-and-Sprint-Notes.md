@@ -121,3 +121,35 @@ Goal: Work on map, focus on high priority features and tasks, especially the rad
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
 
+---
+
+# Sprint 2 Review and Sprint 3 Planning
+
+## Review 
+
+PRs:
+- https://github.com/bcgov/nr-epd-organics-info/pull/352
+- https://github.com/bcgov/nr-epd-organics-info/pull/355
+
+
+- Question: Should selecting the from the search lead to a "selected state"
+  -  
+- Question: Should we add a new state (selected, filtered, hover state)?
+  -  
+
+- Feedback on base layers:
+  -  
+
+- Reflections:
+  -  
+
+Remaining bugs/issues to resolve from this sprint:
+- The base map picker
+
+## Planning
+
+Goal: Work on map, focus on high priority features and tasks, especially the radius search functionality
+- https://github.com/bcgov/nr-epd-organics-info/issues/234
+
+Backlog: https://github.com/orgs/bcgov/projects/171/views/2
+
