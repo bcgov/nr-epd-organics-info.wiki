@@ -142,7 +142,15 @@ PRs:
   - Areas Jamie added: chips / notifications
     - Decision: Middle ground -- let's remove the text, just have a red dot, use the colour from the mockup.
     
+- In whatever PR makes sense, do this: https://github.com/bcgov/nr-epd-organics-info/issues/230
+
 ## Planning
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
+
+Goal: faster and smaller PRs.
+
+Moved over from last week:
+- https://github.com/bcgov/nr-epd-organics-info/issues/249 (Bug)
+
 
