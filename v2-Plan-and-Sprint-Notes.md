@@ -127,29 +127,24 @@ Backlog: https://github.com/orgs/bcgov/projects/171/views/2
 
 ## Review 
 
+Recall, previous goal: Work on map, focus on high priority features and tasks, especially the radius search functionality
+- https://github.com/bcgov/nr-epd-organics-info/issues/234
+
 PRs:
 - https://github.com/bcgov/nr-epd-organics-info/pull/352
+  - Needs documentation about the layer limits 
+  - Comments from Dawn and Konane still need to be addressed
+    - Tested and can't reproduce Konane's issue
+  - Styling updates to match the design system
+
 - https://github.com/bcgov/nr-epd-organics-info/pull/355
-
-
-- Question: Should selecting the from the search lead to a "selected state"
-  -  
-- Question: Should we add a new state (selected, filtered, hover state)?
-  -  
-
-- Feedback on base layers:
-  -  
-
-- Reflections:
-  -  
-
-Remaining bugs/issues to resolve from this sprint:
-- The base map picker
-
+  - Also some styling issues https://github.com/bcgov/nr-epd-organics-info/pull/355#issuecomment-2605371454
+  - Areas Jamie added: chips / notifications
+    - Decision: Middle ground -- let's remove the text, just have a red dot, use the colour from the mockup.
+    
 ## Planning
 
-Goal: Work on map, focus on high priority features and tasks, especially the radius search functionality
-- https://github.com/bcgov/nr-epd-organics-info/issues/234
+
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
 
