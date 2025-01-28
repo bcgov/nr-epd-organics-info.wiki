@@ -154,3 +154,29 @@ Moved over from last week:
 - https://github.com/bcgov/nr-epd-organics-info/issues/249 (Bug)
 
 
+
+---
+
+# Sprint 3 Review and Sprint 4 Planning
+
+## Review 
+
+Recall, previous goal: smaller, faster PRs
+
+PRs:
+- 
+
+- 
+  
+
+
+
+## Planning
+
+Backlog: https://github.com/orgs/bcgov/projects/171/views/2
+
+Goal: 
+
+Moved over from last week:
+- 
+
