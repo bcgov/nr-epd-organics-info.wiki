@@ -163,12 +163,32 @@ Moved over from last week:
 
 Recall, previous goal: smaller, faster PRs
 
+Already merged: buttons, contact us page
 PRs:
-- 
+- https://github.com/bcgov/nr-epd-organics-info/pull/366
+  - the default behaviour for radius search is that is disappears when you click away
+  - question of how to handle what happens when you press "okay" for radius, ability to minimize tray on mobile
+  - polygon search "finish shape" operates
+  - jamie proposal:
+  - DECISION: Final steps 
+    - carry that active badge (like status)
+    - want to grey out okay button once okay locks position, cursor changes back 
+    - add okay button on mobile to reflect polygon behaviour ("finish shape" locks it)
 
-- 
+- Additional ideas from Jamie:
+    - Polygon search if click on first point should close the shape
+    - Allow radius and polygon to persist when close the search
+
+- Did get rid of duplicate Abbotsford, still want to switch to geocoder in backend
+  - Additional ideas if time: switch to geocoder, reticket from here: https://github.com/bcgov/nr-epd-organics-info/issues/249
+
+- PR: https://github.com/bcgov/nr-epd-organics-info/pull/363
+  - update FN layer name
+  - PIDs, they are images, stuck with how it looks
+
+- Additional ideas from Jamie:
+  - convert into vector layer to have more info, to interact with it, etc...
   
-
 
 
 ## Planning
