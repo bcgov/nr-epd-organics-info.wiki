@@ -187,9 +187,11 @@ PRs:
   - PIDs, they are images, stuck with how it looks
 
 - Additional ideas from Jamie:
-  - convert into vector layer to have more info, to interact with it, etc...
-  
+  - convert into vector layer to have more info, to interact with it, etc... (like that beta BC Forestry site)
 
+- New issues
+   - svg link on contact us page not scaling
+   - mobile buttons on map  
 
 ## Planning
 
