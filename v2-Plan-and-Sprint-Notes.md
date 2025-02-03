@@ -202,19 +202,32 @@ PRs:
 Recall, previous goal: get stuff done!
 
 Already merged: radius search, docs
-PRs:
 
-- Discussed feedback from radius search 
-   - Potential action: merge slider under into the radius controls
-   - Action: add a note for the next step under the radius controls
+- PRs: Radius
+   - Discussed feedback from radius search 
+     - Potential action: merge slider under into the radius controls
+     - Action: add a note for the next step under the radius controls
 
-- PR: 
+- PR: Doc extensions
+   - Action: For docs that don't have extension, update to say: "(DOC/DOCX)" ... because during testing noticed getting different doc types
+
+- PR: https://github.com/bcgov/nr-epd-organics-info/pull/373
+   - Compliance and Enforcement updates
+   - One last review from Om for updates to how data is handled
+
+- PR: https://github.com/bcgov/nr-epd-organics-info/pull/371
+   - Authorization details page refactor
+   - Action:
+      - change "Application Status" header weight to match the others (I think h4 in BCDS)
+      - change description to be "{Auth type} - {Job type}"
+      - update the text to the future cms lite link: https://www2.gov.bc.ca/gov/content?id=AF9C921702294B06AD1490034721D3D6
+
+- Check-in on feedback from user testing
+    - Satellite baselayer 
+      - Action: use a globe icon
+    - Data Layers hidden when search results open
+      - Action: move it down with the other map controls all the time, have it be small 
 
 ## Planning
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
-
-Goal: 
-
-Moved over from last week:
-- 
