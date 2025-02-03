@@ -193,6 +193,23 @@ PRs:
    - svg link on contact us page not scaling
    - mobile buttons on map  
 
+---
+
+# Sprint 4 Review and Sprint 5 Planning
+
+## Review 
+
+Recall, previous goal: get stuff done!
+
+Already merged: radius search, docs
+PRs:
+
+- Discussed feedback from radius search 
+   - Potential action: merge slider under into the radius controls
+   - Action: add a note for the next step under the radius controls
+
+- PR: 
+
 ## Planning
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
@@ -201,4 +218,3 @@ Goal:
 
 Moved over from last week:
 - 
-
