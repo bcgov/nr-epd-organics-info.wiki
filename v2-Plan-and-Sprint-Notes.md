@@ -231,3 +231,28 @@ Already merged: radius search, docs
 ## Planning
 
 Backlog: https://github.com/orgs/bcgov/projects/171/views/2
+
+---
+
+# Sprint 5 Review
+
+- Authorization details page updates (PR #371)
+- Fix compost type produced at an organics facility not showing on authorizations page
+  https://github.com/bcgov/nr-epd-organics-info/pull/371
+
+  - Resolved
+
+- Header and footer updates and homepage update (PR#381 comments)
+- List view page updates (PR#381 comments)
+  https://github.com/bcgov/nr-epd-organics-info/pull/381
+
+- Clipping issues (PR#379)
+
+  - Made a new issue to track this bug
+
+- How to video placeholder
+
+  - New PR
+
+
+
